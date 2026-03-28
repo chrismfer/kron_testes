@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Meta tags para prevenir cache do index.html -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    
+    <title>Kronos Arq</title>
+    <script>
+      // GitHub Pages SPA Redirect: restaura a URL original que veio do 404.html
+      (function(l) {
+        if (l.search[1] === 'p') {
+          var decoded = l.search.slice(1).split('&').map(function(s) {
+            return s.replace(/~and~/g, '&');
+          });
+          window.history.replaceState(
+            null, null,
+            l.pathname.slice(0, -1) + (decoded[0] ? '/' + decoded[0] : '') +
+            (decoded[1] ? '?' + decoded[1] : '') + l.hash
+          );
+        }
+      }(window.location));
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./assets/KRONOS_ARQ.svg?v=4" />
+    <link rel="apple-touch-icon" href="./assets/KRONOS_ARQ.svg?v=4" />
+    <meta name="theme-color" content="#0A0F1A">
+    
+    <link rel="manifest" href="./assets/manifest.json?v=3">
+    <script type="module" crossorigin src="./assets/js/index.CdC22iGD.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/css/index.6Kq12DZa.css">
+  </head>
+  <body class="kronos-background text-white">
+    <div id="theme-background-overlay"></div>
+    <div id="root"></div>
+  </body>
+</html>
